@@ -48,10 +48,6 @@
 /*******************************************************************************
 * Macros
 *******************************************************************************/
-/* WDT time out for reset mode, in milliseconds. */
-/* Max limit is given by WDT_MAX_TIMEOUT_MS      */
-#define WDT_TIME_OUT_MS            (4000U)
-
 #define RESET_MODE                 (0U)
 #define SERVICE_MODE               (1U)
 #define WATCHDOG_MODE              (SERVICE_MODE)

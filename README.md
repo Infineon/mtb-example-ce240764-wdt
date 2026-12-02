@@ -7,7 +7,7 @@ This example explains how to set up a watchdog timer (WDT). The WDT resets the d
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce240764-wdt)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDA3NjQiLCJTcGVjIE51bWJlciI6IjAwMi00MDc2NCIsIkRvYyBUaXRsZSI6IlBETDogV2F0Y2hkb2cgdGltZXIiLCJyaWQiOiJrb2ppLm1penVtb3RvQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMi40LjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDA3NjQiLCJTcGVjIE51bWJlciI6IjAwMi00MDc2NCIsIkRvYyBUaXRsZSI6IlBETDogV2F0Y2hkb2cgdGltZXIiLCJyaWQiOiJrb2ppLm1penVtb3RvQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMi41LjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
 
 ## Requirements
 
@@ -301,6 +301,7 @@ Document title: *CE240764* – *PDL: Watchdog timer*
 | 2.2.0   | Added support for KIT_T2G_B-H-16M_LITE |
 | 2.3.0   | Updated design.modus of the KIT_T2G_B-H-16M_LITE for addressing CLK warning      |
 | 2.4.0   | Added support for KIT_T2G-B-E_2GO and KIT_T2G-B-E_LITE and updated to support ModusToolbox&trade; v3.9. |
+| 2.5.0   | Updated main.c |
 <br>
 
 All referenced product or service names and trademarks are the property of their respective owners.
